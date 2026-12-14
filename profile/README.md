@@ -9,7 +9,7 @@ métodos de pago que usan en Cuba (Transfermóvil, tarjetas, PayPal, cripto y m�
 ## Enlaces
 
 - 🌐 [www.tiendly.link](https://www.tiendly.link)
-- 📧 ceo@tiendly.link
+- 📧 hi@tiendly.link
 
 ## Repositorios
 
